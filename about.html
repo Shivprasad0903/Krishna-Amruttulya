@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Krishna Amruttulya</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            align-items: center;
+            padding: 10px 30px;
+            background: linear-gradient(90deg, #ff9966, #ff5e62);
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .navbar .logo img { height: 60px; width: auto; }
+        .business-name { position: absolute; left: 50%; transform: translateX(-50%); }
+        .business-name h1 { font-size: 1.8rem; color: #ffd700; font-weight: bold; margin: 0; }
+        .nav-right { display: flex; align-items: center; margin-left: auto; gap: 25px; }
+        .navbar .menu { display: flex; gap: 25px; font-weight: bold; }
+        .navbar .menu a { color: white; text-decoration: none; transition: color 0.3s; padding: 5px 0; }
+        .navbar .menu a.active { border-bottom: 2px solid #ffd700; }
+        .navbar .menu a:hover { color: #ffd700; }
+        .navbar .social-icons { display: flex; align-items: center; gap: 15px; }
+        .navbar .social-icons img { height: 25px; width: 25px; cursor: pointer; transition: transform 0.2s; }
+        .navbar .social-icons img:hover { transform: scale(1.2); }
+
+        /* Hero Section */
+        .hero { background: url('images/banner.jpg') no-repeat center center/cover; height: 400px; display: flex; align-items: center; justify-content: center; color: white; text-shadow: 0 2px 6px rgba(0,0,0,0.6); font-size: 2rem; font-weight: bold; }
+
+        /* Section styling */
+        section { padding: 50px 30px; max-width: 1200px; margin: 0 auto; }
+        section h2 { font-size: 2rem; margin-bottom: 20px; color: #ff5e62; text-align: center; }
+        section p { font-size: 1.1rem; line-height: 1.8; color: #333; margin-bottom: 15px; text-align: justify; }
+        section img { display: block; max-width: 500px; margin: 20px auto; border-radius: 10px; }
+
+        /* Reviews */
+        .reviews { display: flex; flex-direction: column; gap: 20px; }
+        .review { border: 1px solid #ddd; padding: 15px; border-radius: 10px; background-color: #fdf6f0; }
+
+        /* Contact Form */
+        .contact-form { display: flex; flex-direction: column; gap: 15px; max-width: 600px; margin: 0 auto; }
+        .contact-form input, .contact-form textarea { padding: 10px; border-radius: 5px; border: 1px solid #ccc; width: 100%; }
+        .contact-form button { padding: 10px; border: none; border-radius: 5px; background-color: #ff5e62; color: white; cursor: pointer; transition: background 0.3s; }
+        .contact-form button:hover { background-color: #ff9966; }
+
+        /* Google Map */
+        .map-container { width: 100%; height: 400px; margin: 20px 0; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+
+        /* Footer */
+        footer { background-color: #1f1f1f; color: #fff; padding: 40px 30px; }
+        footer h4 { color: #ff5e62; margin-bottom: 10px; }
+        footer a { color: #fff; text-decoration: none; }
+        footer a:hover { color: #ff5e62; }
+        .footer-bottom { text-align: center; padding-top: 15px; font-size: 0.9rem; color: #ccc; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar .menu { display: none; }
+            .business-name h1 { font-size: 1.4rem; }
+            .hero { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.jpg" alt="Logo">
+        </div>
+        <div class="business-name"><h1>Krishna Amruttulya</h1></div>
+        <div class="nav-right">
+            <div class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About Us</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+            <div class="social-icons">
+                <img src="icons/email.png" alt="Email">
+                <img src="icons/facebook.png" alt="Facebook">
+                <img src="icons/x-icon.png" alt="X">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero">Best Tea Store in Satara</div>
+
+    <!-- About Us -->
+    <section>
+        <h2>About Us</h2>
+        <p>Welcome to Krishna Amruttulya where we provide you with the best tea. We have a reputation for offering good tasting tea to our esteemed customers. A little taste of the tea we make will make you always ask for more. Our store is located in Satara where we have received numerous positive comments on our range and tea quality.</p>
+        <p>We have a team of tea enthusiasts. These individuals come from different backgrounds and they have had experience with different cultures and invariably their teas. Although we are all diverse, staff and customers alike, we have built a rich cultured tea community. You can never feel alone among us. As you sip your tea, you will definitely enjoy the experience and be part of a community.</p>
+        <p>We offer a wide range of teas from many different sources – including local and international varieties. We like to make our teas unique by carefully sourcing and selecting ingredients on the merits of taste and authenticity. Every cup of our tea will leave you with delightfully tickled taste buds.</p>
+    </section>
+
+    <!-- Amenities -->
+    <section>
+        <h2>Amenities</h2>
+        <p>By appointment only</p>
+    </section>
+
+    <!-- Products / We Provide -->
+    <section>
+        <h2>We Provide</h2>
+        <div class="reviews">
+            <p>Available Products: Tea</p>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section>
+        <h2>Reviews</h2>
+        <div class="reviews">
+            <div class="review">
+                <strong>Dattatray Katkar</strong> - 29 Oct 2019<br>खुप छान चहा
+            </div>
+            <div class="review">
+                <strong>Prashant Kadam</strong> - 28 Oct 2019<br>खुप छान चहा
+            </div>
+            <div class="review">
+                <strong>Prashant Munde</strong> - 02 Sep 2020<br>खुप छान चहा
+            </div>
+            <div class="review">
+                <strong>Sonali Katkar</strong> - 29 Oct 2019<br>खुप छान चहा
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+        <h2>Send a Message</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Your Phone Number" required>
+            <textarea placeholder="Tell us about your request" rows="4"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Google Map -->
+    <section>
+        <h2>Location</h2>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3781.23456789!2d73.223071!3d18.535871!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMyJzU5LjkiTiA3M8KwMTMnNDcuMyJF!5e0!3m2!1sen!2sin!4v1695799999999!5m2!1sen!2sin"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <h4>Krishna Amruttulya</h4>
+            <p>Bakula Complex Mayani Chowk, Dahiwadi, Satara, Maharashtra, 415001</p>
+            <p>Email: info@krishnaamruttulya.com</p>
+        </div>
+        <div class="footer-bottom">&copy; 2025 Krishna Amruttulya. All rights reserved.</div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Amruttulya</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Navbar styling */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 30px;
+            background: linear-gradient(90deg, #ff9966, #ff5e62); /* Warm gradient */
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .navbar .logo img {
+            height: 60px;
+            width: auto;
+        }
+
+        .navbar .menu {
+            display: flex;
+            gap: 25px;
+            font-weight: bold;
+        }
+
+        .navbar .menu a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .navbar .menu a:hover {
+            color: #ffd700; /* Golden hover effect */
+        }
+
+        .navbar .social-icons {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .navbar .social-icons img {
+            height: 25px;
+            width: 25px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .navbar .social-icons img:hover {
+            transform: scale(1.2);
+        }
+
+        /* Responsive menu for smaller screens */
+        @media (max-width: 768px) {
+            .navbar .menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <!-- Logo on left -->
+        <div class="logo">
+            <img src="https://speedy.uenicdn.com/98a320a7-4e0c-4ece-beab-a7b55ea316cd/n400_240a/image/upload/v1571469644/business/98a320a7-4e0c-4ece-beab-a7b55ea316cd/IMG-20191016-WA0038jpg.jpg" alt="Business Logo">
+        </div>
+    
+        <!-- Business Name in center -->
+        <div class="business-name">
+            <h1>Krishna Amruttulya</h1>
+        </div>
+    
+        <!-- Menu + Social container on right -->
+        <div class="nav-right">
+            <div class="menu">
+                <a href="about.html">About Us</a>
+                <a href="#location">Location</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+    
+            <div class="social-icons">
+                <span>Share:</span>
+                <img src="email-icon.png" alt="Email">
+                <img src="facebook.png" alt="Facebook">
+                <img src="x-icon.png" alt="X">
+            </div>
+        </div>
+    </nav>
+    
+    <style>
+    /* Navbar styling */
+    .navbar {
+        display: flex;
+        align-items: center;
+        padding: 10px 30px;
+        background: linear-gradient(90deg, #ff9966, #ff5e62);
+        color: white;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        position: relative;
+    }
+    
+    .navbar .logo img {
+        height: 60px;
+        width: auto;
+    }
+    
+    /* Business Name in center */
+    .business-name {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .business-name h1 {
+        font-size: 1.8rem;
+        color: #ffd700; /* Golden color for nice effect */
+        font-weight: bold;
+        margin: 0;
+    }
+    
+    /* Container for menu + social icons on right */
+    .nav-right {
+        display: flex;
+        align-items: center;
+        margin-left: auto;
+        gap: 25px;
+    }
+    
+    .navbar .menu {
+        display: flex;
+        gap: 25px;
+        font-weight: bold;
+    }
+    
+    .navbar .menu a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+    
+    .navbar .menu a:hover {
+        color: #ffd700; /* Golden hover effect */
+    }
+    
+    .navbar .social-icons {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .navbar .social-icons img {
+        height: 25px;
+        width: 25px;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+    
+    .navbar .social-icons img:hover {
+        transform: scale(1.2);
+    }
+    
+    /* Responsive menu for smaller screens */
+    @media (max-width: 768px) {
+        .navbar .menu {
+            display: none;
+        }
+    
+        .business-name h1 {
+            font-size: 1.4rem;
+        }
+    }
+    </style>
+    
+    <!-- Poster Slider Section -->
+<div class="poster-slider">
+    <div class="poster-track">
+        <div class="poster"><img src="https://via.placeholder.com/200x200.png" alt="Poster 1"></div>
+        <div class="poster"><img src="https://via.placeholder.com/200x200.png" alt="Poster 2"></div>
+        <div class="poster"><img src="https://via.placeholder.com/200x200.png" alt="Poster 3"></div>
+        <div class="poster"><img src="https://via.placeholder.com/200x200.png" alt="Poster 4"></div>
+        <!-- Repeat posters if needed -->
+    </div>
+</div>
+
+<style>
+    /* Poster Slider Styling */
+    .poster-slider {
+        width: 100%;
+        overflow: hidden;
+        margin: 30px 0; /* Space below navbar */
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .poster-track {
+        display: flex;
+        width: calc(100% * 8); /* total posters * 2 for looping */
+        animation: slide 20s linear infinite;
+    }
+
+    .poster {
+        flex: 0 0 25%; /* Show 4 posters at a time */
+        padding: 10px;
+    }
+
+    .poster img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    @keyframes slide {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); } /* Moves half track to loop */
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .poster {
+            flex: 0 0 50%; /* Show 2 posters on smaller screens */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .poster {
+            flex: 0 0 100%; /* Show 1 poster on mobile */
+        }
+    }
+</style>
+
+<!-- Products Section -->
+<section class="products-section">
+    <h2>Our Products</h2>
+    <div class="products-grid">
+        <!-- Product Card 1 -->
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 1</h3>
+            <p class="price">$19.99</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 2</h3>
+            <p class="price">$24.99</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 3</h3>
+            <p class="price">$15.99</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 4</h3>
+            <p class="price">$29.99</p>
+        </div>
+
+        <!-- Second Row -->
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 5</h3>
+            <p class="price">$21.99</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 6</h3>
+            <p class="price">$18.99</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 7</h3>
+            <p class="price">$22.99</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200.png?text=Product" alt="Product Image">
+            <h3>Product Name 8</h3>
+            <p class="price">$26.99</p>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Products Section Styling */
+    .products-section {
+        padding: 50px 30px;
+        background-color: #fdf6f0;
+        text-align: center;
+    }
+
+    .products-section h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+        color: #ff5e62;
+        font-weight: bold;
+    }
+
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .product-card {
+        background-color: #fff;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        transition: transform 0.3s, box-shadow 0.3s;
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .product-card img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+
+    .product-card h3 {
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+        color: #333;
+    }
+
+    .product-card .price {
+        font-size: 1rem;
+        color: #ff5e62;
+        font-weight: bold;
+    }
+
+    .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .products-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .products-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<!-- Google Map Section -->
+<section class="location-section">
+    <h2>Our Location</h2>
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3781.23456789!2d73.223071!3d18.535871!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMyJzU5LjkiTiA3M8KwMTMnNDcuMyJF!5e0!3m2!1sen!2sin!4v1695799999999!5m2!1sen!2sin"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+<style>
+.location-section {
+    padding: 50px 30px;
+    text-align: center;
+    background-color: #f9f5f0;
+}
+
+.location-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #ff5e62;
+    font-weight: bold;
+}
+
+.map-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .location-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .map-container iframe {
+        height: 300px;
+    }
+}
+</style>
+
+
+<!-- Footer Section -->
+<footer class="site-footer">
+    <div class="footer-top">
+        <div class="footer-logo">
+            <img src="https://speedy.uenicdn.com/98a320a7-4e0c-4ece-beab-a7b55ea316cd/n400_240a/image/upload/v1571469644/business/98a320a7-4e0c-4ece-beab-a7b55ea316cd/IMG-20191016-WA0038jpg.jpg" alt="Business Logo">
+            <p>Krishna Amruttulya</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="#"><img src="facebook-icon.png" alt="Facebook"></a>
+                <a href="#"><img src="instagram-icon.png" alt="Instagram"></a>
+                <a href="#"><img src="x-icon.png" alt="X"></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Krishna Amruttulya. All rights reserved.</p>
+    </div>
+</footer>
+
+<style>
+    /* Footer Styling */
+    .site-footer {
+        background-color: #1f1f1f;
+        color: #fff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding: 40px 30px 20px 30px;
+    }
+
+    .footer-top {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 30px;
+        margin-bottom: 20px;
+    }
+
+    .footer-logo img {
+        height: 60px;
+        width: auto;
+        margin-bottom: 10px;
+    }
+
+    .footer-logo p {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    .footer-links h4,
+    .footer-newsletter h4,
+    .footer-social h4 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+        color: #ff5e62;
+    }
+
+    .footer-links ul {
+        list-style: none;
+    }
+
+    .footer-links ul li {
+        margin-bottom: 8px;
+    }
+
+    .footer-links ul li a {
+        color: #fff;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+        color: #ff5e62;
+    }
+
+    .footer-newsletter form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .footer-newsletter input[type="email"] {
+        padding: 8px 10px;
+        border-radius: 5px;
+        border: none;
+        flex: 1;
+    }
+
+    .footer-newsletter button {
+        padding: 8px 15px;
+        border: none;
+        border-radius: 5px;
+        background-color: #ff5e62;
+        color: #fff;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .footer-newsletter button:hover {
+        background-color: #ff9966;
+    }
+
+    .footer-social .social-icons {
+        display: flex;
+        gap: 15px;
+    }
+
+    .footer-social .social-icons img {
+        width: 30px;
+        height: 30px;
+        transition: transform 0.3s;
+    }
+
+    .footer-social .social-icons img:hover {
+        transform: scale(1.2);
+    }
+
+    .footer-bottom {
+        text-align: center;
+        border-top: 1px solid rgba(255,255,255,0.2);
+        padding-top: 15px;
+        font-size: 0.9rem;
+        color: #ccc;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .footer-top {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-newsletter form {
+            flex-direction: column;
+        }
+    }
+</style>
+
+
+</body>
+</html>
